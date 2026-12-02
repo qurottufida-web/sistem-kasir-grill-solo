@@ -1,0 +1,6 @@
+# Cadangan: kalau Document Root domain tidak bisa diarahkan ke folder "public",
+# semua request diteruskan ke public/ dan file rahasia (.env, vendor, dll) tidak bisa dibuka dari browser.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
